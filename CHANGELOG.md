@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.4](https://github.com/gbbirkisson/gbb-ha/compare/v0.7.3...v0.7.4) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ty to v1.5.0 ([#517](https://github.com/gbbirkisson/gbb-ha/issues/517)) ([6b4d00d](https://github.com/gbbirkisson/gbb-ha/commit/6b4d00d3da2b10f5bee8bcf02a9c0d95cd75e4f9))
+
 ## [0.7.3](https://github.com/gbbirkisson/gbb-ha/compare/v0.7.2...v0.7.3) (2026-12-16)
 
 
