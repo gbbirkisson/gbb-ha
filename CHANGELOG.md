@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.7.4](https://github.com/gbbirkisson/gbb-ha/compare/v0.7.3...v0.7.4) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ruff to v0.17.8 ([#516](https://github.com/gbbirkisson/gbb-ha/issues/516)) ([5f1686e](https://github.com/gbbirkisson/gbb-ha/commit/5f1686e0ffc12f1944d94905fced5a15d6980fc6))
+* **deps:** update dependency ty to v1.5.0 ([#517](https://github.com/gbbirkisson/gbb-ha/issues/517)) ([6b4d00d](https://github.com/gbbirkisson/gbb-ha/commit/6b4d00d3da2b10f5bee8bcf02a9c0d95cd75e4f9))
+* **deps:** update docker.io/homeassistant/home-assistant docker tag to v2026.12.3 ([#519](https://github.com/gbbirkisson/gbb-ha/issues/519)) ([8da270b](https://github.com/gbbirkisson/gbb-ha/commit/8da270b4c593693c7e2ba7c588636c34586c6967))
+
 ## [0.7.3](https://github.com/gbbirkisson/gbb-ha/compare/v0.7.2...v0.7.3) (2026-12-16)
 
 
